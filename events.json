@@ -554,7 +554,7 @@
     "location": "HoF E.01 / Deutsche Bank room",
     "description": "",
     "description_html": "",
-    "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/money-and-macroeconomics/macro-seminar/calendar-details/cal/event/tx_cal_phpicalendar/2027/02/02/2280.html",
+    "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/money-and-macroeconomics/macro-seminar/calendar-details/cal/event/tx_cal_phpicalendar/2027/02/02/2290.html",
     "source": "Goethe University Frankfurt"
   },
   {
@@ -681,6 +681,24 @@
     "description": "",
     "description_html": "",
     "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/mm/forschung/forschungskolloquien/amos/calendar-details-mm-seminar/cal/event/tx_cal_phpicalendar/2027/02/17/2265.html",
+    "source": "Goethe University Frankfurt"
+  },
+  {
+    "seminar_id": "macro_seminar",
+    "seminar_name": "Macro Seminar",
+    "seminar_page": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/money-and-macroeconomics/macro-seminar.html",
+    "title": "tba - This seminar is on a THURSDAY",
+    "speaker": "Oliver Pfäuti (University of Texas at Austin)",
+    "speaker_url": "",
+    "date": "2027-04-08",
+    "raw_date": "08 April 2027",
+    "time_info": "14:15–15:30",
+    "start_time": "14:15",
+    "end_time": "15:30",
+    "location": "HoF E.01 / Deutsche Bank room",
+    "description": "",
+    "description_html": "",
+    "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/money-and-macroeconomics/macro-seminar/calendar-details/cal/event/tx_cal_phpicalendar/2027/04/08/2280.html",
     "source": "Goethe University Frankfurt"
   }
 ]
