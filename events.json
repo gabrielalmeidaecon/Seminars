@@ -18,24 +18,6 @@
     "source": "Goethe University Frankfurt"
   },
   {
-    "seminar_id": "finance_seminar",
-    "seminar_name": "Finance Seminar Series",
-    "seminar_page": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/finance/seminar/finance-seminar-series/seminar-calendar.html",
-    "title": "tba",
-    "speaker": "Cristian Badarinza, Frankfurt School of Finance & Management",
-    "speaker_url": "https://www.frankfurt-school.de/de/home/research-and-faculty/faculty/faculty-directory/cristian-badarinza",
-    "date": "2026-12-01",
-    "raw_date": "01 December 2026",
-    "time_info": "12:00–13:15",
-    "start_time": "12:00",
-    "end_time": "13:15",
-    "location": "HoF E.01 / Deutsche Bank room",
-    "description": "",
-    "description_html": "",
-    "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/finance/seminar/finance-seminar-series/seminar-calendar/calendar-details/cal/event/tx_cal_phpicalendar/2026/12/01/2229.html",
-    "source": "Goethe University Frankfurt"
-  },
-  {
     "seminar_id": "qep",
     "seminar_name": "Quantitative Economic Policy Seminar",
     "seminar_page": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/eq/seminars/quantitative-economic-policy-seminar.html",
@@ -87,24 +69,6 @@
     "description": "",
     "description_html": "",
     "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/finance/seminar/finance-seminar-series/seminar-calendar/calendar-details/cal/event/tx_cal_phpicalendar/2026/12/15/2231.html",
-    "source": "Goethe University Frankfurt"
-  },
-  {
-    "seminar_id": "macro_seminar",
-    "seminar_name": "Macro Seminar",
-    "seminar_page": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/money-and-macroeconomics/macro-seminar.html",
-    "title": "Do Markets Dream of Artificial Intelligence? Macroeconomic Effects and International Spillovers of AI News Shocks",
-    "speaker": "Maria Sole Pagliari (ECB)",
-    "speaker_url": "",
-    "date": "2026-12-15",
-    "raw_date": "15 December 2026",
-    "time_info": "14:15–15:30",
-    "start_time": "14:15",
-    "end_time": "15:30",
-    "location": "HoF E.01 / Deutsche Bank room",
-    "description": "Full paper:\nhttps://mspagliari.github.io/AI-paper/pdf/AI_paper.pdf\nAbstract:\nThis paper assesses the macroeconomic effects of AI news shocks in the US and the euro area by identifying them from financial markets. The analysis combines a daily equity factor based on firms’ AI exposure with sign, magnitude, and narrative restrictions in a Bayesian VAR, whose identified shocks are then used in monthly local projections. In the US, AI news triggers an investment-led expansion: capital-goods orders rise early and persistently, while aggregate activity responds more gradually. Producer prices increase before consumer prices. The sectoral estimates feature heterogeneous propagation: production is initially stronger and price pressures weaker near the AI production network, whereas task-exposed sectors farther from that network experience larger price increases. In the euro area, equity prices rise and the euro depreciates, while import and energy costs feed into inflation before real activity strengthens. Sectoral price pressures are concentrated mainly outside industries closely connected to the AI production network. The main finding is that AI news generates financial and inflationary responses ahead of the broader productive gains from adoption, thereby posing a challenge for monetary policy.",
-    "description_html": "<p style=\"background:white\"><strong><span style='font-size:11.5pt; font-family:\"Segoe UI\",sans-serif;mso-fareast-font-family:\"Times New Roman\"; color:#242424'>Full paper: </span></strong><span lang=\"EN-GB\" style='font-size:12.0pt;font-family: \"Aptos\",sans-serif;mso-fareast-font-family:Aptos;mso-fareast-theme-font:minor-latin; mso-bidi-font-family:Aptos;mso-ansi-language:EN-GB;mso-fareast-language:EN-US; mso-bidi-language:AR-SA'><a href=\"https://mspagliari.github.io/AI-paper/pdf/AI_paper.pdf\" target=\"_blank\">https://mspagliari.github.io/AI-paper/pdf/AI_paper.pdf</a></span></p>\n<p style=\"background:white\"><strong><span style='font-size:11.5pt; font-family:\"Segoe UI\",sans-serif;mso-fareast-font-family:\"Times New Roman\"; color:#242424'>Abstract: </span></strong><span style='font-size:11.5pt;font-family: \"Segoe UI\",sans-serif;mso-fareast-font-family:\"Times New Roman\";color:#242424'>This paper assesses the macroeconomic effects of AI news shocks in the US and the euro area by identifying them from financial markets. The analysis combines a daily equity factor based on firms’ AI exposure with sign, magnitude, and narrative restrictions in a Bayesian VAR, whose identified shocks are then used in monthly local projections. In the US, AI news triggers an investment-led expansion: capital-goods orders rise early and persistently, while aggregate activity responds more gradually. Producer prices increase before consumer prices. The sectoral estimates feature heterogeneous propagation: production is initially stronger and price pressures weaker near the AI production network, whereas task-exposed sectors farther from that network experience larger price increases. In the euro area, equity prices rise and the euro depreciates, while import and energy costs feed into inflation before real activity strengthens. Sectoral price pressures are concentrated mainly outside industries closely connected to the AI production network. The main finding is that AI news generates financial and inflationary responses ahead of the broader productive gains from adoption, thereby posing a challenge for monetary policy.</span></p>\n<p style=\"background:white\"> </p>\n<p style=\"background:white\"> </p>",
-    "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/money-and-macroeconomics/macro-seminar/calendar-details/cal/event/tx_cal_phpicalendar/2026/12/15/2283.html",
     "source": "Goethe University Frankfurt"
   },
   {
