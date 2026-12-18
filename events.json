@@ -72,24 +72,6 @@
     "source": "Goethe University Frankfurt"
   },
   {
-    "seminar_id": "mm_brownbag",
-    "seminar_name": "Management & Microeconomics Brown Bag",
-    "seminar_page": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/mm/forschung/forschungskolloquien/brown-bag-seminar.html",
-    "title": "Price Dispersion in Limit Order Markets and Microstructure Noise",
-    "speaker": "Jan Reitz",
-    "speaker_url": "",
-    "date": "2026-12-17",
-    "raw_date": "17 December 2026",
-    "time_info": "12:30–13:30",
-    "start_time": "12:30",
-    "end_time": "13:30",
-    "location": "RuW 4.201",
-    "description": "Title:\nPrice Dispersion in Limit Order Markets and Microstructure Noise\nAbstract:\nMidprices fluctuate even when asset values are unchanged. We explain this noise through competition among market makers, who vary their quotes to attract uninformed orders while limiting losses to informed traders. We derive the spread and midprice distributions and show that one quarter of realized spread variance measures the contribution of quote randomization to midprice variance. In NYSE Arca order books, this measure closely matches standard benchmarks for S&P 500 stocks whose spreads exceed one tick, accounting for 77% of midprice variance at one-second sampling and 10% at five minutes.",
-    "description_html": "<p><strong>Title: </strong>Price Dispersion in Limit Order Markets and Microstructure Noise</p>\n<p><strong>Abstract: </strong>Midprices fluctuate even when asset values are unchanged. We explain this noise through competition among market makers, who vary their quotes to attract uninformed orders while limiting losses to informed traders. We derive the spread and midprice distributions and show that one quarter of realized spread variance measures the contribution of quote randomization to midprice variance. In NYSE Arca order books, this measure closely matches standard benchmarks for S&amp;P 500 stocks whose spreads exceed one tick, accounting for 77% of midprice variance at one-second sampling and 10% at five minutes.<strong><br/><br/></strong></p>",
-    "details_url": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/mm/forschung/forschungskolloquien/brown-bag-seminar/calendar-details-mm-bb/cal/event/tx_cal_phpicalendar/2026/12/17/2273.html",
-    "source": "Goethe University Frankfurt"
-  },
-  {
     "seminar_id": "mm_amos",
     "seminar_name": "AMOS Seminar (Management & Microeconomics)",
     "seminar_page": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/mm/forschung/forschungskolloquien/amos.html",
