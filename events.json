@@ -306,6 +306,24 @@
     "source": "Goethe University Frankfurt"
   },
   {
+    "seminar_id": "lawfin",
+    "seminar_name": "LawFin Research Seminar",
+    "seminar_page": "https://www.lawfin.uni-frankfurt.de/events/lawfin-research-seminars",
+    "title": "TBA",
+    "speaker": "Anne-Mari Weber",
+    "speaker_url": "https://wpia.uw.edu.pl/en/eksperci/anne-marie-weber",
+    "date": "2027-02-01",
+    "raw_date": "01 Feb 2027",
+    "time_info": "14:15–15:30",
+    "start_time": "14:15",
+    "end_time": "15:30",
+    "location": "HoF 1.01 + online",
+    "description": "Hybrid event.\nMore information will be available soon.",
+    "description_html": "<p>Hybrid event.</p>\n<p>More information will be available soon.</p>",
+    "details_url": "https://www.lawfin.uni-frankfurt.de/events/event?tx_calendarize_calendar%5Baction%5D=detail&tx_calendarize_calendar%5Bcontroller%5D=Calendar&tx_calendarize_calendar%5Bindex%5D=346&cHash=38ccbb62f93e6a6e0f3e1e3a95144377",
+    "source": "LawFin Goethe University Frankfurt"
+  },
+  {
     "seminar_id": "finance_seminar",
     "seminar_name": "Finance Seminar Series",
     "seminar_page": "https://www.old.wiwi.uni-frankfurt.de/abteilungen/finance/seminar/finance-seminar-series/seminar-calendar.html",
